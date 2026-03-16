@@ -44,7 +44,7 @@ const technologies: Technology[] = [
   },
   {
     name: 'Node.js',
-    icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/2560px-Node.js_logo.svg.png',
+    icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1280px-Node.js_logo.svg.png',
     url: 'https://nodejs.org'
   },
   {
