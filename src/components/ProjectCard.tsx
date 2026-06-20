@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { useDarkMode } from '../hooks/useDarkMode';
+import { useState } from "react";
+import { useDarkMode } from "../hooks/useDarkMode";
 
 interface Technology {
   name: string;
@@ -13,7 +13,9 @@ interface Project {
   image: string;
   github: string;
   technologies: Technology[];
-  imagePosition?: string; 
+  technologiesLabel: string;
+  repositoryLabel: string;
+  imagePosition?: string;
 }
 
 interface ProjectCardProps {
@@ -30,7 +32,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       target="_blank"
       rel="noopener noreferrer"
       className="group block h-full relative"
-      aria-label={`Open ${project.title} repository`}
+      aria-label={project.repositoryLabel}
     >
       <div
         className="
@@ -42,11 +44,11 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         "
         style={{
           backgroundColor: isDark
-            ? 'rgba(31, 41, 55, 0.5)'
-            : 'rgba(255, 255, 255, 1)',
+            ? "rgba(31, 41, 55, 0.5)"
+            : "rgba(255, 255, 255, 1)",
           border: `1px solid ${
-            isDark ? 'rgba(55, 65, 81, 1)' : 'rgba(229, 231, 235, 1)'
-          }`
+            isDark ? "rgba(55, 65, 81, 1)" : "rgba(229, 231, 235, 1)"
+          }`,
         }}
       >
         <div className="w-full h-[220px] overflow-hidden">
@@ -63,7 +65,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                 group-hover:scale-[1.02]
               "
               style={{
-                objectPosition: project.imagePosition ?? 'center'
+                objectPosition: project.imagePosition ?? "center",
               }}
               onError={() => setImageError(true)}
             />
@@ -87,9 +89,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         </div>
 
         <div className="p-6 flex flex-col">
-          <h3 className="text-2xl font-bold mb-3">
-            {project.title}
-          </h3>
+          <h3 className="text-2xl font-bold mb-3">{project.title}</h3>
 
           <p className="text-sm opacity-75 mb-2 leading-relaxed">
             {project.description}
@@ -97,7 +97,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
           <div className="mb-7">
             <p className="text-xs font-semibold uppercase tracking-wide opacity-60 mb-2">
-              Technologies Used
+              {project.technologiesLabel}
             </p>
 
             <div className="flex flex-wrap gap-2">
@@ -107,8 +107,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-medium"
                   style={{
                     backgroundColor: isDark
-                      ? 'rgba(55, 65, 81, 0.6)'
-                      : 'rgba(243, 244, 246, 1)'
+                      ? "rgba(55, 65, 81, 0.6)"
+                      : "rgba(243, 244, 246, 1)",
                   }}
                 >
                   <img
@@ -116,7 +116,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                     alt=""
                     className="w-4 h-4"
                     onError={(e) => {
-                      e.currentTarget.style.display = 'none';
+                      e.currentTarget.style.display = "none";
                     }}
                   />
                   {tech.name}
@@ -133,11 +133,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             transition-opacity
           "
         >
-          <svg
-            className="w-7 h-7"
-            viewBox="0 0 24 24"
-            fill="currentColor"
-          >
+          <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
             <path
               fillRule="evenodd"
               clipRule="evenodd"

@@ -20,27 +20,25 @@
   },
   "projects": {
     "title": "Projetos em Destaque",
-    "description": "Uma coleção de projetos que demonstram minhas habilidades em desenvolvimento full-stack, do conceito ao deploy.",
+    "description": "Uma seleção de projetos que mostra meu trabalho com produto, arquitetura e execução técnica, com foco em soluções claras e úteis.",
+    "technologiesUsed": "Tecnologias Utilizadas",
+    "openRepository": "Abrir repositório de {title}",
     "projectsList": {
-      "beautyFlowApi": {
-        "title": "BeautyFlow API",
-        "description": "BeautyFlow API é uma API REST para salões de beleza com módulos de clientes, serviços, agenda e autenticação por perfis. O projeto aplica validações robustas, organização por domínio e padrões de backend focados em estabilidade, segurança e crescimento sustentável para operações reais de atendimento contínuo."
+      "saldoo": {
+        "title": "Saldoo",
+        "description": "Plataforma de gestão financeira desenvolvida para centralizar o acompanhamento da vida financeira em um único ambiente. O sistema permite registrar receitas e despesas, organizar transações por categorias, acompanhar a evolução do saldo e visualizar indicadores que ajudam o usuário a entender melhor seus hábitos financeiros. Além do controle financeiro, conta com um assistente inteligente integrado para apoiar dúvidas e decisões do dia a dia."
       },
-      "snap2pdf": {
-        "title": "Snap2PDF",
-        "description": "Snap2PDF é uma aplicação web para converter imagens em PDF com fluxo direto de upload, ordenação e exportação em segundos. O projeto: prioriza rapidez operacional, interface limpa e geração consistente de documentos para uso diário, atendendo cenários de estudo, trabalho e compartilhamento com poucos cliques."
-      },
-      "simpleCRM": {
-        "title": "SimpleCRM",
-        "description": "SimpleCRM é uma plataforma para freelancers e equipes pequenas organizarem clientes e contatos, tarefas e etapas do funil em um único painel. O projeto combina interface objetiva com regras de negócio claras, histórico de interações e estrutura escalável para evoluir sem perder desempenho ou manutenibilidade."
+      "campusApi": {
+        "title": "Campus API",
+        "description": "API para gerenciamento acadêmico, desenvolvida para organizar alunos, professores, disciplinas e matrículas em uma estrutura relacional. O projeto trabalha regras como status de matrícula, lançamento de notas, cálculo automático de média e emissão de histórico, separando responsabilidades entre controle, serviço, persistência e banco de dados."
       },
       "orderFlow": {
         "title": "OrderFlow API",
-        "description": "OrderFlow API é um backend B2B para gestão de clientes e pedidos com regras de negócio explícitas, persistência confiável e arquitetura limpa. A solução: organiza domínio, aplicação e infraestrutura para facilitar manutenção, integração com outros sistemas e evolução segura em ambientes de produção exigentes."
+        "description": "API para gestão de clientes e pedidos em ambientes empresariais. O projeto organiza regras de negócio, persistência e estrutura da aplicação de forma separada, facilitando manutenção, integração com outros sistemas e evolução segura conforme novas demandas surgem."
       },
-      "saldofy": {
-        "title": "Saldofy",
-        "description": "Saldofy é uma aplicação financeira para registrar receitas, despesas, metas e categorias em fluxos pessoais e empresariais. O sistema: oferece visão do caixa, relatórios periódicos e acompanhamento de indicadores para apoiar decisões rápidas, com navegação intuitiva e base preparada para crescimento contínuo."
+      "simpleCrm": {
+        "title": "SimpleCRM",
+        "description": "Plataforma para freelancers e pequenas equipes organizarem clientes, contatos, tarefas e etapas de relacionamento. O projeto concentra informações comerciais em um fluxo simples, com foco em organização, clareza das regras e evolução gradual sem tornar a aplicação desnecessariamente complexa."
       }
     },
     "technologiesUsed": "Tecnologias Utilizadas"

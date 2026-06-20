@@ -20,31 +20,25 @@
   },
   "projects": {
     "title": "Featured Projects",
-    "description": "A collection of projects showcasing my skills in full-stack development, from concept to deployment.",
+    "description": "A curated selection of projects that reflects my work across product, architecture, and technical execution, with a focus on clear and useful solutions.",
+    "technologiesUsed": "Technologies Used",
+    "openRepository": "Open {title} repository",
     "projectsList": {
-      "beautyFlowApi": {
-        "title": "BeautyFlow API",
-        "description": "BeautyFlow API is a REST API for beauty salons with modules for clients, services, scheduling, and role-based authentication. The project: applies strong validations, domain-oriented organization, and backend patterns focused on stability, security, and sustainable growth for real service operations at scale."
+      "saldoo": {
+        "title": "Saldoo",
+        "description": "Financial management platform built to centralize personal finance tracking in one place. The system allows users to register income and expenses, organize transactions by category, track balance evolution, and view indicators that help them better understand their financial habits. Beyond financial control, it includes an integrated intelligent assistant to support everyday questions and decisions."
       },
-      "snap2pdf": {
-        "title": "Snap2PDF",
-        "description": "Snap2PDF is a web application focused on converting images into PDF files through a direct upload, ordering, and export flow. The project prioritizes speed, a clean interface, and consistent document generation for daily use cases, serving study, work and sharing routines with minimal friction across devices."
-      },
-      "asyncTaskManager": {
-        "title": "Asynctask Manager",
-        "description": "Asynctask Manager is a system for asynchronous job processing with queues, workers, retries and monitoring. The architecture is designed for high concurrency, fault tolerance, and predictable execution, enabling teams to run background workflows safely and scale processing capacity in production environments."
-      },
-      "simpleCRM": {
-        "title": "SimpleCRM",
-        "description": "SimpleCRM is a platform for freelancers and teams to manage clients, contacts, tasks, and pipeline stages in one workspace. The project: combines an objective interface with clear business rules, complete interaction history, and a scalable structure that evolves without losing performance or maintainability."
+      "campusApi": {
+        "title": "Campus API",
+        "description": "Academic management API built to organize students, teachers, courses, and enrollments in a relational structure. The project handles rules such as enrollment status, grade registration, automatic average calculation, and academic history generation, separating responsibilities between controller, service, persistence, and database layers."
       },
       "orderFlow": {
-        "title": "OrderFlow",
-        "description": "OrderFlow API is a B2B backend for customer and order management with explicit business rules, reliable persistence, and layered architecture. The solution separates domain, application, and infrastructure concerns to improve maintainability, integration with external systems and safe evolution in production."
-      },      
-      "saldofy": {
-        "title": "Saldofy",
-        "description": "Saldofy is a web application for tracking income, expenses, goals, and categories across personal and business flows. The system delivers consolidated cash visibility, periodic reports and indicators to support faster decisions, with intuitive navigation and a foundation built for long-term product evolution."
+        "title": "OrderFlow API",
+        "description": "API for managing customers and orders in business environments. The project organizes business rules, persistence, and application structure separately, making maintenance, system integration, and safe evolution easier as new requirements appear."
+      },
+      "simpleCrm": {
+        "title": "SimpleCRM",
+        "description": "Platform for freelancers and small teams to organize clients, contacts, tasks, and relationship stages. The project centralizes commercial information in a simple flow, focusing on organization, clear rules, and gradual evolution without making the application unnecessarily complex."
       }
     },
     "technologiesUsed": "Technologies Used"
