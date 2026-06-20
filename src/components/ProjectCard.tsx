@@ -36,22 +36,26 @@ export default function ProjectCard({ project }: ProjectCardProps) {
     >
       <div
         className="
-          h-full rounded-lg overflow-hidden
+          relative flex h-full flex-col overflow-hidden rounded-[1.5rem]
           transition-all duration-300 ease-out
-          group-hover:scale-[1.02]
-          group-hover:shadow-2xl
-          relative
+          hover:-translate-y-1
+          hover:shadow-2xl
         "
         style={{
           backgroundColor: isDark
-            ? "rgba(31, 41, 55, 0.5)"
-            : "rgba(255, 255, 255, 1)",
+            ? "rgba(17, 24, 39, 0.82)"
+            : "rgba(255, 255, 255, 0.96)",
           border: `1px solid ${
-            isDark ? "rgba(55, 65, 81, 1)" : "rgba(229, 231, 235, 1)"
+            isDark ? "rgba(75, 85, 99, 0.6)" : "rgba(226, 232, 240, 1)"
           }`,
+          boxShadow: isDark
+            ? "0 24px 60px rgba(0, 0, 0, 0.28)"
+            : "0 22px 50px rgba(15, 23, 42, 0.10)",
         }}
       >
-        <div className="w-full h-[220px] overflow-hidden">
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-cyan-400 via-sky-500 to-emerald-400 opacity-90" />
+
+        <div className="w-full h-[190px] sm:h-[220px] overflow-hidden bg-slate-100/70 dark:bg-slate-800/40">
           {!imageError ? (
             <img
               src={project.image}
@@ -88,14 +92,18 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           )}
         </div>
 
-        <div className="p-6 flex flex-col">
-          <h3 className="text-2xl font-bold mb-3">{project.title}</h3>
+        <div className="p-5 sm:p-6 lg:p-5 flex flex-1 flex-col">
+          <div className="mb-4 lg:mb-2">
+            <h3 className="text-xl sm:text-2xl font-bold leading-tight text-balance">
+              {project.title}
+            </h3>
 
-          <p className="text-sm opacity-75 mb-2 leading-relaxed">
-            {project.description}
-          </p>
+            <p className="project-description mt-3 text-[0.92rem] sm:text-sm leading-6 opacity-[0.78] text-balance">
+              {project.description}
+            </p>
+          </div>
 
-          <div className="mb-7">
+          <div className="mt-auto lg:mt-2">
             <p className="text-xs font-semibold uppercase tracking-wide opacity-60 mb-2">
               {project.technologiesLabel}
             </p>
@@ -104,17 +112,17 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               {project.technologies.map((tech) => (
                 <span
                   key={tech.name}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-medium"
+                  className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[0.68rem] font-medium sm:px-3 sm:text-xs"
                   style={{
                     backgroundColor: isDark
-                      ? "rgba(55, 65, 81, 0.6)"
+                      ? "rgba(55, 65, 81, 0.72)"
                       : "rgba(243, 244, 246, 1)",
                   }}
                 >
                   <img
                     src={tech.icon}
                     alt=""
-                    className="w-4 h-4"
+                    className="w-3.5 h-3.5 sm:w-4 sm:h-4"
                     onError={(e) => {
                       e.currentTarget.style.display = "none";
                     }}

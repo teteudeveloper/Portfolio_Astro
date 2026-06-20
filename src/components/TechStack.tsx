@@ -8,29 +8,29 @@ interface Technology {
 
 const technologies: Technology[] = [
   {
-    name: 'HTML',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg',
-    url: 'https://developer.mozilla.org/en-US/docs/Web/HTML'
+    name: 'PHP',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg',
+    url: 'https://www.php.net'
   },
   {
-    name: 'CSS',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg',
-    url: 'https://developer.mozilla.org/en-US/docs/Web/CSS'
+    name: 'Laravel',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg',
+    url: 'https://laravel.com'
   },
   {
-    name: 'Tailwind CSS',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg',
-    url: 'https://tailwindcss.com'
+    name: 'Java',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg',
+    url: 'https://www.oracle.com/java/'
+  },
+  {
+    name: 'Spring Boot',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg',
+    url: 'https://spring.io/projects/spring-boot'
   },
   {
     name: 'TypeScript',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
     url: 'https://www.typescriptlang.org'
-  },
-  {
-    name: 'JavaScript',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
-    url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript'
   },
   {
     name: 'React',
@@ -41,26 +41,6 @@ const technologies: Technology[] = [
     name: 'Next.js',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg',
     url: 'https://nextjs.org'
-  },
-  {
-    name: 'Node.js',
-    icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1280px-Node.js_logo.svg.png',
-    url: 'https://nodejs.org'
-  },
-  {
-    name: 'Astro',
-    icon: 'https://images.seeklogo.com/logo-png/47/2/astro-icon-logo-png_seeklogo-477952.png',
-    url: 'https://docs.astro.build'
-  },
-  {
-    name: 'Java',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg',
-    url: 'https://www.oracle.com/java/'   
-  },
-  {
-    name: 'Spring Boot',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg',
-    url: 'https://spring.io/projects/spring-boot'
   },
   {
     name: 'PostgreSQL',

@@ -8,14 +8,14 @@
   "hero": {
     "greeting": "Hello, my name is",
     "name": "Matheus",
-    "description": "I am a full-stack developer and I work on building modern web applications, focusing on architecture, organization, and well structured solutions.",
+    "description": "I am a software engineer focused on building applications and systems, with an emphasis on architecture, data modeling, and solutions that evolve alongside the business.",
     "cta": "Get in touch"
   },
   "about": {
     "title": "About Me",
     "skillsTitle": "My Skills",
-    "paragraph1": "I work as a full-stack developer focused on designing and developing complete digital solutions that are scalable, reliable, and well structured. My experience spans across the entire development process, allowing me to transform ideas into functional and efficient web applications. On the front end, I build interfaces that combine performance, usability, and visual consistency, always prioritizing a clean user experience and thoughtful design.",
-    "paragraph2": "On the back end, I develop robust APIs and systems with attention to architecture, data integrity, and long term maintainability. I actively contribute to product evolution by optimizing workflows, improving system quality, and ensuring technical consistency throughout each stage of development. I also have a strong interest in application security, following best practices related to authentication, access control, API protection, and secure system design.",
+    "paragraph1": "I work in software development with a focus on building applications driven by business rules, data, and processes. Throughout my career, I have worked on projects that span from web interfaces to APIs, services, and data modeling, which gave me a broader view of how the different parts of a system relate to one another.",
+    "paragraph2": "I have a strong interest in problems that require organization, clarity, and structure. For that reason, much of my work is related to business rule definition, domain modeling, service integration, and the evolution of applications that need to accommodate new features without compromising consistency. I believe good solutions emerge when business requirements, user experience, and technical decisions are treated as parts of the same problem. That is the perspective I try to apply in the projects I work on.",
     "cta": "More information"
   },
   "projects": {
@@ -26,19 +26,19 @@
     "projectsList": {
       "saldoo": {
         "title": "Saldoo",
-        "description": "Financial management platform built to centralize personal finance tracking in one place. The system allows users to register income and expenses, organize transactions by category, track balance evolution, and view indicators that help them better understand their financial habits. Beyond financial control, it includes an integrated intelligent assistant to support everyday questions and decisions."
+        "description": "Financial management platform created to bring income, expenses, categories, and indicators together in one place. The app helps users track balance, understand habits, and make clearer decisions, while also including an integrated intelligent assistant for everyday support in a single workspace."
       },
       "campusApi": {
         "title": "Campus API",
-        "description": "Academic management API built to organize students, teachers, courses, and enrollments in a relational structure. The project handles rules such as enrollment status, grade registration, automatic average calculation, and academic history generation, separating responsibilities between controller, service, persistence, and database layers."
+        "description": "Academic API built to organize students, teachers, courses, and enrollments in a relational model. It applies rules such as enrollment status, grade entry, average calculation, and transcript generation, with responsibilities clearly split across controller, service, persistence, and database layers."
       },
       "orderFlow": {
         "title": "OrderFlow API",
-        "description": "API for managing customers and orders in business environments. The project organizes business rules, persistence, and application structure separately, making maintenance, system integration, and safe evolution easier as new requirements appear."
+        "description": "API for managing customers and orders in business environments. The structure keeps business rules, persistence, and application concerns separate, making maintenance, integrations, and safe evolution easier as new needs appear across the product. That keeps the domain predictable and reduces the cost of future changes."
       },
       "simpleCrm": {
         "title": "SimpleCRM",
-        "description": "Platform for freelancers and small teams to organize clients, contacts, tasks, and relationship stages. The project centralizes commercial information in a simple flow, focusing on organization, clear rules, and gradual evolution without making the application unnecessarily complex."
+        "description": "Platform for freelancers and small teams to organize clients, contacts, tasks, and relationship stages in a simple workflow. The focus is on centralizing commercial information, keeping rules clear, and evolving the application gradually without adding unnecessary complexity or day-to-day friction."
       }
     },
     "technologiesUsed": "Technologies Used"

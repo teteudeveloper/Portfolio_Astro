@@ -10,3 +10,53 @@ body {
   background-color: #000000;
   color: #ffffff;
 }
+
+.projects-carousel {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.projects-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.projects-carousel-item {
+  flex: 0 0 auto;
+  width: clamp(20rem, 88vw, 24rem);
+  scroll-snap-align: start;
+}
+
+.project-description {
+  overflow: visible;
+  text-wrap: pretty;
+}
+
+@media (max-width: 1023px) {
+  .project-description {
+    min-height: 8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .projects-carousel {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .projects-carousel-item {
+    width: auto;
+  }
+
+  .project-description {
+    display: block;
+    min-height: 0;
+  }
+}

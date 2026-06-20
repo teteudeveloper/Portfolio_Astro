@@ -8,14 +8,14 @@
   "hero": {
     "greeting": "Olá, meu nome é",
     "name": "Matheus",
-    "description": "Sou um desenvolvedor full-stack e trabalho na construção de aplicações web modernas, com foco em arquitetura, organização e soluções bem estruturadas.",
+    "description": "Sou um engenheiro de software e atuo no desenvolvimento de aplicações e sistemas, com foco em arquitetura, modelagem de dados e construção de soluções que acompanham a evolução do negócio.",
     "cta": "Entre em contato"
   },
   "about": {
     "title": "Sobre Mim",
     "skillsTitle": "Minhas Habilidades",
-    "paragraph1": "Trabalho como desenvolvedor full-stack focado em projetar e desenvolver soluções digitais completas, escaláveis, confiáveis e bem estruturadas. Minha experiência abrange todo o processo de desenvolvimento, permitindo-me transformar ideias em aplicações web funcionais e eficientes. No front-end, construo interfaces que combinam performance, usabilidade e consistência visual, sempre priorizando uma experiência de usuário limpa e design atencioso.",
-    "paragraph2": "No back-end, desenvolvo APIs e sistemas robustos com atenção à arquitetura, integridade de dados e manutenibilidade a longo prazo. Contribuo ativamente para a evolução do produto otimizando fluxos de trabalho, melhorando a qualidade do sistema e garantindo consistência técnica em cada etapa do desenvolvimento. Também tenho forte interesse em segurança de aplicações, seguindo as melhores práticas relacionadas à autenticação, controle de acesso, proteção de APIs e design seguro de sistemas.",
+    "paragraph1": "Atuo no desenvolvimento de software com foco na construção de aplicações orientadas por regras de negócio, dados e processos. Ao longo da minha trajetória trabalhei em projetos que envolvem desde interfaces web até APIs, serviços e modelagem de dados, o que me permitiu desenvolver uma visão mais ampla sobre como diferentes partes de um sistema se relacionam.",
+    "paragraph2": "Tenho especial interesse por problemas que exigem organização, clareza e estrutura. Por isso, grande parte do meu trabalho está relacionada à definição de regras de negócio, modelagem de domínio, integração entre serviços e evolução de aplicações que precisam acomodar novas funcionalidades sem comprometer sua consistência. Acredito que boas soluções surgem quando requisitos de negócio, experiência do usuário e decisões técnicas são tratados como partes do mesmo problema. É essa visão que procuro aplicar no desenvolvimento dos projetos em que participo.",
     "cta": "Mais informações"
   },
   "projects": {
@@ -26,19 +26,19 @@
     "projectsList": {
       "saldoo": {
         "title": "Saldoo",
-        "description": "Plataforma de gestão financeira desenvolvida para centralizar o acompanhamento da vida financeira em um único ambiente. O sistema permite registrar receitas e despesas, organizar transações por categorias, acompanhar a evolução do saldo e visualizar indicadores que ajudam o usuário a entender melhor seus hábitos financeiros. Além do controle financeiro, conta com um assistente inteligente integrado para apoiar dúvidas e decisões do dia a dia."
+        "description": "Plataforma de gestão financeira criada para reunir receitas, despesas, categorias e indicadores em um só lugar. A aplicação ajuda o usuário a acompanhar o saldo, entender seus hábitos e tomar decisões com mais clareza, sem abrir mão de um assistente inteligente integrado para apoio no dia a dia."
       },
       "campusApi": {
         "title": "Campus API",
-        "description": "API para gerenciamento acadêmico, desenvolvida para organizar alunos, professores, disciplinas e matrículas em uma estrutura relacional. O projeto trabalha regras como status de matrícula, lançamento de notas, cálculo automático de média e emissão de histórico, separando responsabilidades entre controle, serviço, persistência e banco de dados."
+        "description": "API acadêmica criada para organizar alunos, professores, disciplinas e matrículas em uma base relacional. A solução aplica regras como status de matrícula, lançamento de notas, cálculo de média e histórico escolar, com responsabilidades bem separadas entre controller, service, persistência e banco de dados."
       },
       "orderFlow": {
         "title": "OrderFlow API",
-        "description": "API para gestão de clientes e pedidos em ambientes empresariais. O projeto organiza regras de negócio, persistência e estrutura da aplicação de forma separada, facilitando manutenção, integração com outros sistemas e evolução segura conforme novas demandas surgem."
+        "description": "API para gestão de clientes e pedidos em ambientes empresariais. A estrutura mantém regras de negócio, persistência e aplicação separadas, facilitando manutenção, integrações e evolução segura conforme novas demandas aparecem ao longo do produto. Isso mantém o domínio previsível e reduz o custo de mudanças futuras."
       },
       "simpleCrm": {
         "title": "SimpleCRM",
-        "description": "Plataforma para freelancers e pequenas equipes organizarem clientes, contatos, tarefas e etapas de relacionamento. O projeto concentra informações comerciais em um fluxo simples, com foco em organização, clareza das regras e evolução gradual sem tornar a aplicação desnecessariamente complexa."
+        "description": "Plataforma para freelancers e equipes pequenas organizarem clientes, contatos, tarefas e etapas de relacionamento em um fluxo simples. O foco está em centralizar informações comerciais, manter regras claras e evoluir a aplicação de forma gradual, sem adicionar complexidade desnecessária nem burocracia."
       }
     },
     "technologiesUsed": "Tecnologias Utilizadas"
