@@ -39,23 +39,21 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           relative flex h-full flex-col overflow-hidden rounded-[1.5rem]
           transition-all duration-300 ease-out
           hover:-translate-y-1
-          hover:shadow-2xl
+          hover:shadow-xl
         "
         style={{
           backgroundColor: isDark
             ? "rgba(17, 24, 39, 0.82)"
             : "rgba(255, 255, 255, 0.96)",
           border: `1px solid ${
-            isDark ? "rgba(75, 85, 99, 0.6)" : "rgba(226, 232, 240, 1)"
+            isDark ? "rgba(75, 85, 99, 0.45)" : "rgba(226, 232, 240, 0.9)"
           }`,
           boxShadow: isDark
-            ? "0 24px 60px rgba(0, 0, 0, 0.28)"
-            : "0 22px 50px rgba(15, 23, 42, 0.10)",
+            ? "0 18px 40px rgba(0, 0, 0, 0.22)"
+            : "0 16px 36px rgba(15, 23, 42, 0.08)",
         }}
       >
-        <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-cyan-400 via-sky-500 to-emerald-400 opacity-90" />
-
-        <div className="w-full h-[190px] sm:h-[220px] overflow-hidden bg-slate-100/70 dark:bg-slate-800/40">
+        <div className="w-full h-[190px] sm:h-[220px] overflow-hidden border-b border-slate-200/80 bg-slate-100/70 dark:border-slate-700/60 dark:bg-slate-800/40">
           {!imageError ? (
             <img
               src={project.image}

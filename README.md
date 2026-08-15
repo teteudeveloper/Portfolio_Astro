@@ -65,7 +65,6 @@ You can reach out or learn more through the following platforms:
 
 - LinkedIn: https://www.linkedin.com/in/teteudev/  
 - GitHub: https://github.com/teteudeveloper  
-- Instagram: https://instagram.com/teteudev  
 
 ---
 
