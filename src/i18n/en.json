@@ -6,46 +6,49 @@
     "contact": "Contact"
   },
   "hero": {
-    "greeting": "Hello, my name is",
+    "greeting": "Hi, I'm",
     "name": "Matheus",
-    "description": "I am a software engineer focused on building applications and systems, with an emphasis on architecture, data modeling, and solutions that evolve alongside the business.",
-    "cta": "Get in touch"
+    "description": "Software engineer who turns complex business rules into reliable, scalable systems that are easy to evolve. I work across architecture, backend, frontend and applied artificial intelligence, from technical design to production.",
+    "cta": "Let's talk"
   },
   "about": {
-    "title": "About Me",
+    "title": "About me",
     "skillsTitle": "My Skills",
-    "paragraph1": "I work in software development with a focus on building applications driven by business rules, data, and processes. Throughout my career, I have worked on projects that span from web interfaces to APIs, services, and data modeling, which gave me a broader view of how the different parts of a system relate to one another.",
-    "paragraph2": "I have a strong interest in problems that require organization, clarity, and structure. For that reason, much of my work is related to business rule definition, domain modeling, service integration, and the evolution of applications that need to accommodate new features without compromising consistency. I believe good solutions emerge when business requirements, user experience, and technical decisions are treated as parts of the same problem. That is the perspective I try to apply in the projects I work on.",
-    "cta": "More information"
+    "paragraph1": "I work end to end in software development: I understand the business problem, model the domain, define the architecture and deliver everything from backend APIs and integrations to responsive, accessible and fast frontend interfaces, always with the user experience in mind. I have experience with business management systems, financial and billing workflows, multi-tenant platforms with data isolation, and modernization of critical legacy applications, evolving code incrementally without disrupting operations.",
+    "paragraph2": "Languages and frameworks are tools. The value I deliver lies in the fundamentals: clear architecture, well-separated responsibilities, explicit business rules, testing, data consistency and rigorous root cause analysis. I also bring artificial intelligence into engineering: I design agents with well-defined scope and validation criteria and build RAG systems with hybrid search, answers grounded in verifiable sources and agent integration through MCP.",
+    "cta": "See projects"
   },
   "projects": {
-    "title": "Featured Projects",
-    "description": "A curated selection of projects that reflects my work across product, architecture, and technical execution, with a focus on clear and useful solutions.",
+    "title": "Featured projects",
+    "description": "Projects that show how I think about and build software: well-modeled domains, real business rules and architecture designed to evolve.",
     "technologiesUsed": "Technologies Used",
     "openRepository": "Open {title} repository",
     "projectsList": {
+      "docmind": {
+        "title": "DocMind",
+        "description": "Advanced, open source, multi-tenant RAG engine built with Go, Rust and React. It combines vector search (pgvector HNSW) and PostgreSQL full-text with Reciprocal Rank Fusion, verifies every citation after generation and abstains when there is no evidence. Includes Row-Level Security isolation, a resilient ingestion queue and an MCP server for AI agents."
+      },
       "saldoo": {
         "title": "Saldoo",
-        "description": "Financial management platform created to bring income, expenses, categories, and indicators together in one place. The app helps users track balance, understand habits, and make clearer decisions, while also including an integrated intelligent assistant for everyday support in a single workspace."
+        "description": "Personal finance platform that brings income, expenses, categories and indicators into a single dashboard. It helps users track their balance, understand their habits and make clearer decisions, with an integrated smart assistant for everyday support."
       },
       "campusApi": {
         "title": "Campus API",
-        "description": "Academic API built to organize students, teachers, courses, and enrollments in a relational model. It applies rules such as enrollment status, grade entry, average calculation, and transcript generation, with responsibilities clearly split across controller, service, persistence, and database layers."
+        "description": "Academic management API that organizes students, teachers, courses and enrollments in a relational model. It applies rules such as enrollment status, grade entry, average calculation and transcripts, with controller, service and persistence layers kept cleanly apart."
       },
       "orderFlow": {
         "title": "OrderFlow API",
-        "description": "API for managing customers and orders in business environments. The structure keeps business rules, persistence, and application concerns separate, making maintenance, integrations, and safe evolution easier as new needs appear across the product. That keeps the domain predictable and reduces the cost of future changes."
+        "description": "REST API for B2B customer and order management. The order lifecycle is enforced by the domain, with strong validation and reliable persistence, in a layered architecture that makes maintenance, integrations and safe evolution easier."
       },
       "simpleCrm": {
         "title": "SimpleCRM",
-        "description": "Platform for freelancers and small teams to organize clients, contacts, tasks, and relationship stages in a simple workflow. The focus is on centralizing commercial information, keeping rules clear, and evolving the application gradually without adding unnecessary complexity or day-to-day friction."
+        "description": "CRM for freelancers and small businesses to manage clients, interaction history and the customer lifecycle. It centralizes commercial information with per-user data isolation and explicit business rules, without unnecessary complexity."
       }
-    },
-    "technologiesUsed": "Technologies Used"
+    }
   },
   "contact": {
     "title": "Get in touch",
-    "description": "Do you have a project in mind or want to learn more about how I can help? Feel free to send me a message or connect through my social media.",
+    "description": "Have a technical challenge, a project or an opportunity in mind? Let's talk. Send me a message through the form or find me on social media.",
     "form": {
       "nameLabel": "Name",
       "emailLabel": "Email",

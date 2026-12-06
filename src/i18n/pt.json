@@ -6,46 +6,49 @@
     "contact": "Contato"
   },
   "hero": {
-    "greeting": "Olá, meu nome é",
+    "greeting": "Olá, eu sou",
     "name": "Matheus",
-    "description": "Sou um engenheiro de software e atuo no desenvolvimento de aplicações e sistemas, com foco em arquitetura, modelagem de dados e construção de soluções que acompanham a evolução do negócio.",
-    "cta": "Entre em contato"
+    "description": "Engenheiro de software que transforma regras de negócio complexas em sistemas confiáveis, escaláveis e fáceis de evoluir. Atuo com arquitetura, backend, frontend e inteligência artificial aplicada, da concepção técnica até a produção.",
+    "cta": "Vamos conversar"
   },
   "about": {
-    "title": "Sobre Mim",
+    "title": "Sobre mim",
     "skillsTitle": "Minhas Habilidades",
-    "paragraph1": "Atuo no desenvolvimento de software com foco na construção de aplicações orientadas por regras de negócio, dados e processos. Ao longo da minha trajetória trabalhei em projetos que envolvem desde interfaces web até APIs, serviços e modelagem de dados, o que me permitiu desenvolver uma visão mais ampla sobre como diferentes partes de um sistema se relacionam.",
-    "paragraph2": "Tenho especial interesse por problemas que exigem organização, clareza e estrutura. Por isso, grande parte do meu trabalho está relacionada à definição de regras de negócio, modelagem de domínio, integração entre serviços e evolução de aplicações que precisam acomodar novas funcionalidades sem comprometer sua consistência. Acredito que boas soluções surgem quando requisitos de negócio, experiência do usuário e decisões técnicas são tratados como partes do mesmo problema. É essa visão que procuro aplicar no desenvolvimento dos projetos em que participo.",
-    "cta": "Mais informações"
+    "paragraph1": "Atuo de ponta a ponta no desenvolvimento de software: entendo o problema de negócio, modelo o domínio, defino a arquitetura e entrego desde APIs e integrações no backend até interfaces responsivas, acessíveis e rápidas no frontend, sempre com atenção à experiência de quem usa. Tenho experiência com sistemas de gestão, fluxos financeiros e faturamento, plataformas multi-tenant com isolamento de dados e modernização de aplicações legadas críticas, evoluindo o código de forma incremental sem interromper a operação.",
+    "paragraph2": "Linguagens e frameworks são ferramentas. O valor que entrego está nos fundamentos: arquitetura clara, responsabilidades bem separadas, regras de negócio explícitas, testes, consistência de dados e investigação rigorosa de causa raiz. Também levo inteligência artificial para dentro da engenharia: projeto agentes com escopo e critérios de validação bem definidos e construo sistemas RAG com busca híbrida, respostas fundamentadas em fontes verificáveis e integração com agentes via MCP.",
+    "cta": "Ver projetos"
   },
   "projects": {
-    "title": "Projetos em Destaque",
-    "description": "Uma seleção de projetos que mostra meu trabalho com produto, arquitetura e execução técnica, com foco em soluções claras e úteis.",
+    "title": "Projetos em destaque",
+    "description": "Projetos que mostram como penso e construo software: domínio bem modelado, regras de negócio reais e arquitetura pensada para evoluir.",
     "technologiesUsed": "Tecnologias Utilizadas",
     "openRepository": "Abrir repositório de {title}",
     "projectsList": {
+      "docmind": {
+        "title": "DocMind",
+        "description": "Motor de RAG avançado, open source e multi-tenant, construído em Go, Rust e React. Combina busca vetorial (pgvector HNSW) e full-text do PostgreSQL com Reciprocal Rank Fusion, valida cada citação após a geração e se abstém quando não há evidência. Inclui isolamento por Row-Level Security, fila de ingestão resiliente e servidor MCP para agentes de IA."
+      },
       "saldoo": {
         "title": "Saldoo",
-        "description": "Plataforma de gestão financeira criada para reunir receitas, despesas, categorias e indicadores em um só lugar. A aplicação ajuda o usuário a acompanhar o saldo, entender seus hábitos e tomar decisões com mais clareza, sem abrir mão de um assistente inteligente integrado para apoio no dia a dia."
+        "description": "Plataforma de gestão financeira que reúne receitas, despesas, categorias e indicadores em um só painel. Ajuda o usuário a acompanhar o saldo, entender seus hábitos e tomar decisões com mais clareza, com um assistente inteligente integrado para apoio no dia a dia."
       },
       "campusApi": {
         "title": "Campus API",
-        "description": "API acadêmica criada para organizar alunos, professores, disciplinas e matrículas em uma base relacional. A solução aplica regras como status de matrícula, lançamento de notas, cálculo de média e histórico escolar, com responsabilidades bem separadas entre controller, service, persistência e banco de dados."
+        "description": "API de gestão acadêmica que organiza alunos, professores, disciplinas e matrículas em uma base relacional. Aplica regras como status de matrícula, lançamento de notas, cálculo de média e histórico escolar, com controller, service e persistência bem separados."
       },
       "orderFlow": {
         "title": "OrderFlow API",
-        "description": "API para gestão de clientes e pedidos em ambientes empresariais. A estrutura mantém regras de negócio, persistência e aplicação separadas, facilitando manutenção, integrações e evolução segura conforme novas demandas aparecem ao longo do produto. Isso mantém o domínio previsível e reduz o custo de mudanças futuras."
+        "description": "API REST para gestão de clientes e pedidos B2B. O ciclo de vida do pedido é imposto pelo domínio, com validação forte e persistência confiável, em uma arquitetura em camadas que facilita manutenção, integrações e evolução segura."
       },
       "simpleCrm": {
         "title": "SimpleCRM",
-        "description": "Plataforma para freelancers e equipes pequenas organizarem clientes, contatos, tarefas e etapas de relacionamento em um fluxo simples. O foco está em centralizar informações comerciais, manter regras claras e evoluir a aplicação de forma gradual, sem adicionar complexidade desnecessária nem burocracia."
+        "description": "CRM para freelancers e pequenas empresas organizarem clientes, histórico de interações e o ciclo de vida do cliente. Centraliza informações comerciais com isolamento de dados por usuário e regras de negócio explícitas, sem complexidade desnecessária."
       }
-    },
-    "technologiesUsed": "Tecnologias Utilizadas"
+    }
   },
   "contact": {
     "title": "Entre em contato",
-    "description": "Você tem um projeto em mente ou quer saber mais sobre como posso ajudar? Sinta-se à vontade para me enviar uma mensagem ou se conectar através das minhas redes sociais.",
+    "description": "Tem um desafio técnico, um projeto ou uma oportunidade em mente? Vamos conversar. Me envie uma mensagem pelo formulário ou me encontre nas redes.",
     "form": {
       "nameLabel": "Nome",
       "emailLabel": "E-mail",
