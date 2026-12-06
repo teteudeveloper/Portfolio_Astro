@@ -28,9 +28,29 @@ const technologies: Technology[] = [
     url: 'https://spring.io/projects/spring-boot'
   },
   {
+    name: 'Go',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg',
+    url: 'https://go.dev'
+  },
+  {
+    name: 'Rust',
+    icon: 'https://cdn.simpleicons.org/rust/DEA584',
+    url: 'https://www.rust-lang.org'
+  },
+  {
     name: 'TypeScript',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
     url: 'https://www.typescriptlang.org'
+  },
+  {
+    name: 'Node.js',
+    icon: 'https://cdn.simpleicons.org/nodedotjs/5FA04E',
+    url: 'https://nodejs.org'
+  },
+  {
+    name: 'NestJS',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg',
+    url: 'https://nestjs.com'
   },
   {
     name: 'React',
@@ -41,6 +61,26 @@ const technologies: Technology[] = [
     name: 'Next.js',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg',
     url: 'https://nextjs.org'
+  },
+  {
+    name: 'Tailwind CSS',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg',
+    url: 'https://tailwindcss.com'
+  },
+  {
+    name: 'Astro',
+    icon: 'https://cdn.simpleicons.org/astro/FF5D01',
+    url: 'https://astro.build'
+  },
+  {
+    name: 'Hugging Face',
+    icon: 'https://cdn.simpleicons.org/huggingface',
+    url: 'https://huggingface.co'
+  },
+  {
+    name: 'LangChain',
+    icon: 'https://cdn.simpleicons.org/langchain/1C9C8C',
+    url: 'https://www.langchain.com'
   },
   {
     name: 'PostgreSQL',
@@ -77,15 +117,15 @@ export default function TechStack() {
     const checkDarkMode = () => {
       setIsDark(document.documentElement.classList.contains('dark'));
     };
-    
+
     checkDarkMode();
-    
+
     const observer = new MutationObserver(checkDarkMode);
     observer.observe(document.documentElement, {
       attributes: true,
       attributeFilter: ['class']
     });
-    
+
     return () => observer.disconnect();
   }, []);
 
@@ -108,8 +148,8 @@ export default function TechStack() {
               borderWidth: '2px',
               borderStyle: 'solid',
               borderColor: isDark ? 'rgba(75, 85, 99, 1)' : 'rgba(229, 231, 235, 1)',
-              boxShadow: hoveredIndex === index 
-                ? isDark 
+              boxShadow: hoveredIndex === index
+                ? isDark
                   ? '0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2)'
                   : '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)'
                 : '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)'
@@ -117,13 +157,13 @@ export default function TechStack() {
           >
             <div className="relative flex flex-col items-center justify-center space-y-3">
               <div className="w-16 h-16 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
-                <img 
-                  src={tech.icon} 
+                <img
+                  src={tech.icon}
                   alt={tech.name}
-                  className="w-full h-full object-contain"
+                  className="w-full h-full object-contain rounded-xl"
                 />
               </div>
-              <h3 
+              <h3
                 className="text-sm font-semibold text-center whitespace-nowrap"
                 style={{ color: isDark ? '#ffffff' : '#111827' }}
               >
@@ -132,10 +172,10 @@ export default function TechStack() {
             </div>
 
             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-              <div 
+              <div
                 className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000"
                 style={{
-                  background: isDark 
+                  background: isDark
                     ? 'linear-gradient(to right, transparent, rgba(255, 255, 255, 0.1), transparent)'
                     : 'linear-gradient(to right, transparent, rgba(255, 255, 255, 0.5), transparent)'
                 }}
