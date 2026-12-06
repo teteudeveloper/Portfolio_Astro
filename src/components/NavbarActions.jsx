@@ -43,6 +43,13 @@ export default function NavbarActions() {
     }
   }, []);
 
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => e.key === "Escape" && setOpen(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
   const t = dictionaries[locale];
 
   function toggle(type) {
@@ -138,10 +145,12 @@ export default function NavbarActions() {
           onClick={() => toggle("menu")}
           className="md:hidden w-8 h-8 flex items-center justify-center
           rounded-md hover:bg-black/5 dark:hover:bg-white/5 transition"
-          aria-label="Open menu"
+          aria-label={open === "menu" ? "Close menu" : "Open menu"}
+          aria-expanded={open === "menu"}
+          aria-controls="mobile-menu"
           type="button"
         >
-          ☰
+          {open === "menu" ? "✕" : "☰"}
         </button>
       </div>
 
@@ -173,27 +182,49 @@ export default function NavbarActions() {
         </div>
       )}
 
+      {open && (
+        <button
+          type="button"
+          aria-label="Close"
+          tabIndex={-1}
+          onClick={closeAll}
+          className={`fixed inset-x-0 top-16 h-[100dvh] z-40 cursor-default ${
+            open === "menu" ? "bg-black/50 md:hidden" : "bg-transparent"
+          }`}
+        />
+      )}
+
       {open === "menu" && (
-        <div
-          className="fixed top-16 mt-2 right-4 sm:right-6 lg:right-8 z-50
-          w-48 rounded-md
+        <nav
+          id="mobile-menu"
+          className="md:hidden fixed inset-x-0 top-16 z-50
           bg-bg-light dark:bg-bg-dark
-          border border-gray-border dark:border-gray-dark-border
-          shadow-lg p-4 text-sm flex flex-col space-y-4"
+          text-text-light dark:text-text-dark
+          border-b border-gray-border dark:border-gray-dark-border
+          shadow-lg"
         >
-          <a href="#home" onClick={closeAll}>
-            {t.navbar.home}
-          </a>
-          <a href="#about" onClick={closeAll}>
-            {t.navbar.about}
-          </a>
-          <a href="#projects" onClick={closeAll}>
-            {t.navbar.projects}
-          </a>
-          <a href="#contact" onClick={closeAll}>
-            {t.navbar.contact}
-          </a>
-        </div>
+          <ul className="container mx-auto px-4 sm:px-6 py-2 flex flex-col">
+            {[
+              ["#home", t.navbar.home],
+              ["#about", t.navbar.about],
+              ["#projects", t.navbar.projects],
+              ["#contact", t.navbar.contact],
+            ].map(([href, label]) => (
+              <li
+                key={href}
+                className="border-b border-gray-border dark:border-gray-dark-border last:border-0"
+              >
+                <a
+                  href={href}
+                  onClick={closeAll}
+                  className="block py-3 text-base font-medium hover:opacity-70 transition"
+                >
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
       )}
     </>
   );

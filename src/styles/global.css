@@ -1,5 +1,17 @@
 @import "tailwindcss";
 
+/* Tailwind v4 não lê tailwind.config.cjs: o tema e o dark mode por classe ficam aqui */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-bg-light: #ffffff;
+  --color-bg-dark: #000000;
+  --color-text-light: #000000;
+  --color-text-dark: #ffffff;
+  --color-gray-border: #e5e5e5;
+  --color-gray-dark-border: #333333;
+}
+
 /* Forçar mudança de cores no dark mode */
 body {
   background-color: #ffffff;
@@ -42,21 +54,15 @@ body {
   }
 }
 
+/* Desktop: carrossel horizontal com 3 cards visíveis */
 @media (min-width: 1024px) {
   .projects-carousel {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1.5rem;
-    overflow: visible;
-    padding-bottom: 0;
+    gap: 2rem;
+    padding: 0.5rem 0.25rem 1rem;
+    scroll-padding-inline: 0.25rem;
   }
 
   .projects-carousel-item {
-    width: auto;
-  }
-
-  .project-description {
-    display: block;
-    min-height: 0;
+    width: calc((100% - 4rem) / 3);
   }
 }
