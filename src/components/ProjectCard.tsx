@@ -53,7 +53,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             : "0 16px 36px rgba(15, 23, 42, 0.08)",
         }}
       >
-        <div className="w-full h-[190px] sm:h-[220px] overflow-hidden border-b border-slate-200/80 bg-slate-100/70 dark:border-slate-700/60 dark:bg-slate-800/40">
+        <div className="w-full h-[200px] sm:h-[230px] overflow-hidden border-b border-slate-200/80 bg-slate-100/70 dark:border-slate-700/60 dark:bg-slate-800/40">
           {!imageError ? (
             <img
               src={project.image}
@@ -90,18 +90,18 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           )}
         </div>
 
-        <div className="p-5 sm:p-6 lg:p-5 flex flex-1 flex-col">
-          <div className="mb-4 lg:mb-2">
+        <div className="p-6 sm:p-7 flex flex-1 flex-col">
+          <div className="mb-5">
             <h3 className="text-xl sm:text-2xl font-bold leading-tight text-balance">
               {project.title}
             </h3>
 
-            <p className="project-description mt-3 text-[0.92rem] sm:text-sm leading-6 opacity-[0.78] text-balance">
+            <p className="project-description mt-3 text-[0.95rem] leading-7 opacity-[0.8] text-pretty">
               {project.description}
             </p>
           </div>
 
-          <div className="mt-auto lg:mt-2">
+          <div className="mt-auto pr-10">
             <p className="text-xs font-semibold uppercase tracking-wide opacity-60 mb-2">
               {project.technologiesLabel}
             </p>
@@ -134,7 +134,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
         <div
           className="
-            absolute bottom-4 right-4
+            absolute bottom-5 right-5
             opacity-70 group-hover:opacity-100
             transition-opacity
           "

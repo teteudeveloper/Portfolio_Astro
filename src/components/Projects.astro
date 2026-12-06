@@ -19,6 +19,20 @@ type Project = {
 
 const projects: Project[] = [
   {
+    id: 'docmind',
+    image: '/docmind.png',
+    imagePosition: 'center top',
+    github: 'https://github.com/teteudeveloper/DocMind',
+    technologies: [
+      { name: 'Go', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg' },
+      { name: 'Rust', icon: 'https://cdn.simpleicons.org/rust/DEA584' },
+      { name: 'TypeScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
+      { name: 'React', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
+      { name: 'PostgreSQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg' },
+      { name: 'Docker', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' }
+    ]
+  },
+  {
     id: 'saldoo',
     image: '/saldoo.png',
     github: 'https://github.com/teteudeveloper/Saldoo',
@@ -100,13 +114,102 @@ const translatedProjects = projects.map((project) => {
         </p>
       </div>
 
-      <div class="projects-carousel">
-        {translatedProjects.map((project) => (
-          <div class="projects-carousel-item">
-            <ProjectCard project={project} client:load />
+      <div class="relative" data-projects-slider>
+        <div class="projects-carousel" data-track>
+          {translatedProjects.map((project) => (
+            <div class="projects-carousel-item">
+              <ProjectCard project={project} client:load />
+            </div>
+          ))}
+        </div>
+
+        <div class="mt-8 flex items-center justify-center gap-4">
+          <button
+            type="button"
+            data-prev
+            aria-label={locale === "pt" ? "Projetos anteriores" : "Previous projects"}
+            class="w-11 h-11 flex items-center justify-center rounded-full
+            border border-gray-border dark:border-gray-dark-border
+            hover:bg-black/5 dark:hover:bg-white/10 transition
+            disabled:opacity-30 disabled:cursor-not-allowed"
+          >
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+
+          <div class="flex items-center gap-2" data-dots>
+            {translatedProjects.map((project, index) => (
+              <button
+                type="button"
+                data-dot={index}
+                aria-label={project.title}
+                class="h-2 w-2 rounded-full bg-current opacity-30 transition-all duration-300"
+              />
+            ))}
           </div>
-        ))}
+
+          <button
+            type="button"
+            data-next
+            aria-label={locale === "pt" ? "Próximos projetos" : "Next projects"}
+            class="w-11 h-11 flex items-center justify-center rounded-full
+            border border-gray-border dark:border-gray-dark-border
+            hover:bg-black/5 dark:hover:bg-white/10 transition
+            disabled:opacity-30 disabled:cursor-not-allowed"
+          >
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<script>
+  function setupProjectsSlider() {
+    const slider = document.querySelector<HTMLElement>("[data-projects-slider]");
+    if (!slider || slider.dataset.ready) return;
+    slider.dataset.ready = "true";
+
+    const track = slider.querySelector<HTMLElement>("[data-track]")!;
+    const prev = slider.querySelector<HTMLButtonElement>("[data-prev]")!;
+    const next = slider.querySelector<HTMLButtonElement>("[data-next]")!;
+    const dots = [...slider.querySelectorAll<HTMLButtonElement>("[data-dot]")];
+    const items = [...track.children] as HTMLElement[];
+
+    const step = () => {
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      return (items[0]?.offsetWidth ?? 0) + gap;
+    };
+
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      prev.disabled = track.scrollLeft <= 8;
+      next.disabled = track.scrollLeft >= max - 8;
+      const current = Math.round(track.scrollLeft / (step() || 1));
+      const visible = Math.max(1, Math.round(track.clientWidth / (step() || 1)));
+      const positions = Math.max(1, items.length - visible + 1);
+      dots.forEach((dot, i) => {
+        dot.hidden = i >= positions;
+        const active = i === current;
+        dot.style.opacity = active ? "1" : "0.3";
+        dot.style.width = active ? "1.5rem" : "0.5rem";
+      });
+    };
+
+    prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+    next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+    dots.forEach((dot, i) =>
+      dot.addEventListener("click", () => track.scrollTo({ left: i * step(), behavior: "smooth" }))
+    );
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  }
+
+  setupProjectsSlider();
+  document.addEventListener("astro:page-load", setupProjectsSlider);
+</script>
