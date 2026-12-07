@@ -30,19 +30,19 @@
       },
       "saldoo": {
         "title": "Saldoo",
-        "description": "Personal finance platform that brings income, expenses, categories and indicators into a single dashboard. It helps users track their balance, understand their habits and make clearer decisions, with an integrated smart assistant for everyday support."
+        "description": "Personal finance SaaS platform with income, expenses, categories, goals and a financial health score calculated from the user's own data. Built with a Laravel REST API, a decoupled React frontend and an independent Python AI module that uses account data to provide contextual financial guidance, with JWT authentication and strict per-user data isolation."
       },
       "campusApi": {
         "title": "Campus API",
-        "description": "Academic management API that organizes students, teachers, courses and enrollments in a relational model. It applies rules such as enrollment status, grade entry, average calculation and transcripts, with controller, service and persistence layers kept cleanly apart."
+        "description": "Academic management REST API built with Java 21 and Spring Boot, featuring JWT authentication, refresh token rotation and reuse detection. Role and resource-ownership authorization, enrollment and grading rules with pessimistic locking for concurrency, versioned Flyway migrations, RFC 9457 error responses and integration tests with Testcontainers."
       },
       "orderFlow": {
         "title": "OrderFlow API",
-        "description": "REST API for B2B customer and order management. The order lifecycle is enforced by the domain, with strong validation and reliable persistence, in a layered architecture that makes maintenance, integrations and safe evolution easier."
+        "description": "REST API for B2B customer and order management in a layered Spring Boot architecture. The order lifecycle is enforced by the domain, blocking invalid transitions, with automatic total calculation, strong validation, global exception handling, Actuator health checks, pagination and unit and integration tests covering the business rules."
       },
       "simpleCrm": {
         "title": "SimpleCRM",
-        "description": "CRM for freelancers and small businesses to manage clients, interaction history and the customer lifecycle. It centralizes commercial information with per-user data isolation and explicit business rules, without unnecessary complexity."
+        "description": "CRM for freelancers and small businesses to centralize clients, dated interaction history and the full customer lifecycle (lead, active, inactive). Built with Next.js, TypeScript and Prisma on top of PostgreSQL, with authentication on every route, strict per-user data isolation, authorization checks and business rules validated before any database write."
       }
     }
   },

@@ -39,7 +39,7 @@ body {
 
 .projects-carousel-item {
   flex: 0 0 auto;
-  width: clamp(20rem, 88vw, 24rem);
+  width: 20.5rem;
   scroll-snap-align: start;
 }
 
@@ -61,8 +61,16 @@ body {
     padding: 0.5rem 0.25rem 1rem;
     scroll-padding-inline: 0.25rem;
   }
+}
 
+/* Largura fixa: o texto quebra igual em qualquer tela */
+@media (min-width: 640px) {
   .projects-carousel-item {
-    width: calc((100% - 4rem) / 3);
+    width: 24rem;
   }
+}
+
+/* Reserva sempre 3 linhas de tecnologias para os cards ficarem alinhados */
+.project-techs {
+  min-height: 6.75rem;
 }

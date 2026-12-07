@@ -106,7 +106,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               {project.technologiesLabel}
             </p>
 
-            <div className="flex flex-wrap gap-2">
+            <div className="project-techs flex flex-wrap content-start gap-2">
               {project.technologies.map((tech) => (
                 <span
                   key={tech.name}

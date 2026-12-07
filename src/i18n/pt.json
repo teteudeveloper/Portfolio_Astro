@@ -30,19 +30,19 @@
       },
       "saldoo": {
         "title": "Saldoo",
-        "description": "Plataforma de gestão financeira que reúne receitas, despesas, categorias e indicadores em um só painel. Ajuda o usuário a acompanhar o saldo, entender seus hábitos e tomar decisões com mais clareza, com um assistente inteligente integrado para apoio no dia a dia."
+        "description": "Plataforma SaaS de gestão financeira com receitas, despesas, categorias, metas e um score de saúde financeira calculado a partir dos dados do usuário. API REST em Laravel, frontend desacoplado em React e um módulo de IA independente em Python, que usa os dados da conta para gerar orientações contextualizadas, com autenticação JWT e isolamento por usuário."
       },
       "campusApi": {
         "title": "Campus API",
-        "description": "API de gestão acadêmica que organiza alunos, professores, disciplinas e matrículas em uma base relacional. Aplica regras como status de matrícula, lançamento de notas, cálculo de média e histórico escolar, com controller, service e persistência bem separados."
+        "description": "API REST de gestão acadêmica em Java 21 e Spring Boot com autenticação JWT, rotação de refresh token e detecção de reutilização. Autorização por perfil e por vínculo com o recurso, regras de matrícula e notas com controle de concorrência via lock pessimista, migrações versionadas com Flyway, erros no padrão RFC 9457 e testes de integração com Testcontainers."
       },
       "orderFlow": {
         "title": "OrderFlow API",
-        "description": "API REST para gestão de clientes e pedidos B2B. O ciclo de vida do pedido é imposto pelo domínio, com validação forte e persistência confiável, em uma arquitetura em camadas que facilita manutenção, integrações e evolução segura."
+        "description": "API REST para gestão de clientes e pedidos B2B em arquitetura em camadas com Spring Boot. O ciclo de vida do pedido é imposto pelo domínio, bloqueando transições inválidas, com cálculo automático de totais, validação forte, tratamento global de exceções, health checks via Actuator, paginação e testes unitários e de integração cobrindo as regras de negócio."
       },
       "simpleCrm": {
         "title": "SimpleCRM",
-        "description": "CRM para freelancers e pequenas empresas organizarem clientes, histórico de interações e o ciclo de vida do cliente. Centraliza informações comerciais com isolamento de dados por usuário e regras de negócio explícitas, sem complexidade desnecessária."
+        "description": "CRM para freelancers e pequenas empresas centralizarem clientes, histórico de interações datadas e o ciclo de vida do cliente (lead, ativo, inativo). Construído com Next.js, TypeScript e Prisma sobre PostgreSQL, com autenticação obrigatória em todas as rotas, isolamento estrito de dados por usuário e regras de negócio validadas antes de qualquer escrita no banco."
       }
     }
   },
